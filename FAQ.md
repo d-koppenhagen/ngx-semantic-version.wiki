@@ -1,5 +1,5 @@
 <details>
-<summary id="changelog-links-incorrect">
+<summary>
 <b>Why are the links in my <code>CHANGELOG.md</code> file not generated correctly?</b>
 </summary>
 <p>This issue can appear if you don't have the either the `repository` or the `bugs` field configured in your `package.json` file.
@@ -7,7 +7,7 @@ Check out <a href="https://github.com/conventional-changelog/conventional-change
 </details>
 
 <details>
-<summary id="preprelease">
+<summary>
 <b>How can a create a pre-release?</b>
 </summary>
 <p>
