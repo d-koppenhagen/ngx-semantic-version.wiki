@@ -1,7 +1,3 @@
-Welcome to the wiki! Here you will find additional information and FAQ's related to _ngx-semantic-version_.
-
-# FAQ
-
 <details>
 <summary id="changelog-links-incorrect">Why are the links in my <code>CHANGELOG.md</code> file not generated correctly?</summary>
 <p>This issue can appear if you don't have the either the `repository` or the `bugs` field configured in your `package.json` file.
